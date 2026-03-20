@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "currentState": "CODE",
+  "currentState": "CODE_LOOP",
   "feature": {
     "name": "UML Chart AI Website",
     "slug": "uml-chart-ai-website",
@@ -8,11 +8,45 @@
   },
   "mode": "research",
   "startedAt": "2026-03-19",
-  "completedStates": ["RESEARCH", "SPEC", "BEADS"],
+  "completedStates": [
+    "RESEARCH",
+    "SPEC",
+    "BEADS"
+  ],
   "failedAttempts": 0,
-  "beadsEpic": "demo_final-3y5",
-  "doltRemote": "https://doltremoteapi.dolthub.com/congcp/landingpage",
+  "beadsEpic": "uml_diagram-psf",
+  "doltRemote": "https://doltremoteapi.dolthub.com/c4_tunn/uml_diagram",
   "worktree": null,
   "prNumber": null,
-  "lastError": null
+  "lastError": null,
+  "heroScreen": "jMCqg",
+  "designSystem": "docs/c4flow/designs/uml-chart-ai-website/uml-chart-ai-website.pen",
+  "screenCount": 6,
+  "infraConfig": {
+    "subdomain": "uml-chart-ai-website",
+    "awsRegion": "us-east-1",
+    "appPort": 3000,
+    "sshCidr": "27.72.100.51/32",
+    "certbotEmail": "nguyentu.uet@gmail.com",
+    "domain": "c4vibe.codes",
+    "cloudflareZoneId": "9ae8d314ba1d56a1144ba9b35486fcfa"
+  },
+  "infraState": {
+    "appliedAt": "2026-03-20T07:20:50Z",
+    "ec2Host": "3.219.131.61",
+    "fqdn": "uml-chart-ai-website.c4vibe.codes",
+    "appPort": 3000,
+    "tfDir": "docs/c4flow/terraform/uml-chart-ai-website",
+    "nginxConfigured": true,
+    "sslConfigured": false,
+    "githubSecretsConfigured": true
+  },
+  "taskLoop": {
+    "currentTaskId": "uml_diagram-psf.1",
+    "currentTaskSlug": "project-setup-prisma-schema-db-migration",
+    "currentBranch": "feat/uml_diagram-psf.1-project-setup-prisma-schema-db-migration",
+    "subState": "CODING",
+    "completedTasks": [],
+    "failedTasks": []
+  }
 }
